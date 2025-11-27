@@ -1,0 +1,8 @@
+venv\scripts\activate
+cd frontend
+npm run dev
+
+
+venv\scripts\activate
+cd backend
+python manage.py runserver

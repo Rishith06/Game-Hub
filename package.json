@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@tanstack/react-query": "4.28",
+    "@tanstack/react-query-devtools": "4.28",
+    "react-router-dom": "^6.10.0",
+    "zustand": "^4.3.7"
+  }
+}

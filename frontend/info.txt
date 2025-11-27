@@ -1,0 +1,5 @@
+client secret(twitch -idbi ): 7ybcc73gsy242rnvcal0oh66gydpmq
+client-id : tikxuomcpd6skwfj6g6f7au1800opi
+
+
+npm i @tanstack/react-query@4.28
